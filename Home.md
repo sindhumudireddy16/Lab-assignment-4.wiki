@@ -8,3 +8,4 @@ Google maps API
 Navigation flow:
 
 • Below is the installed application 'android application'
+![](https://github.com/sindhumudireddy16/Lab-assignment-4/blob/master/Documentation/desktop%20view.PNG)
