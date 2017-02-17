@@ -10,3 +10,4 @@ Navigation flow:
 • Below is the installed application 'android application'
 ![](https://github.com/sindhumudireddy16/Lab-assignment-4/blob/master/Documentation/desktop%20view.PNG)
 ![](https://github.com/sindhumudireddy16/Lab-assignment-4/blob/master/Documentation/login%20page.PNG)
+![](https://github.com/sindhumudireddy16/Lab-assignment-4/blob/master/Documentation/register%20page.PNG)
