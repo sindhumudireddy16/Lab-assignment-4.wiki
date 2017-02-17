@@ -9,7 +9,8 @@ Navigation flow:
 
 • Below is the installed application 'android application'
 ![](https://github.com/sindhumudireddy16/Lab-assignment-4/blob/master/Documentation/desktop%20view.PNG)
- Login page which contains fields to enter both username and password.
+ 
+Login page which contains fields to enter both username and password.
 
 ![](https://github.com/sindhumudireddy16/Lab-assignment-4/blob/master/Documentation/login%20page.PNG)
   
